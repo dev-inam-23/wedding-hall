@@ -62,11 +62,11 @@
              p.style.opacity='1'
              p.style.transform='translateY(0)'
 
-            },400)
+            },200)
             setTimeout(()=>{
               btn.style.opacity='1'
               btn.style.transform='translateY(0)'
-            },400)
+            },200)
         });
     
        
